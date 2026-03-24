@@ -1,44 +1,53 @@
-ServiceNow Incident Lifecycle Lab
-Scenario
+#  ServiceNow Incident Lifecycle Lab
 
+## Scenario
+User (John Adams) reported being unable to send or receive emails. Outlook was not syncing.
 
+---
 
+## 1. Ticket Creation
+![Ticket Creation](screenshots/1-ticket-created.png)
 
-User (John Adams) was unable to send or receive emails due to Outlook not syncing.
+Created a new incident and captured initial issue details.
 
-Incident Details
-Category: Software
-Priority: Moderate
-Assignment Group: Service Desk
-Workflow Performed
-1. Ticket Creation
+---
 
-Created an incident with full issue description.
+## 2. Investigation
+![Ticket Details](screenshots/2-ticket-details.png)
 
-2. Investigation
-Moved ticket to In Progress
-Verified issue
-Began troubleshooting
-3. Resolution
-Restarted mail services (simulated)
-Confirmed issue resolved
-Closed ticket with resolution notes
-Skills Demonstrated
-Incident lifecycle management
-ITSM workflow
-Troubleshooting methodology
-Documentation
-Screenshots
-Created
+- Verified user issue  
+- Categorized as Inquiry / Help  
+- Set priority to Moderate  
+- Assigned to Service Desk  
 
+---
 
+## 3. Incident In Progress
+![In Progress](screenshots/3-incident-in-progress.png)
 
+Ticket moved to In Progress while troubleshooting began.
 
-List
+---
 
+## 4. Resolution
+![Resolution Details](screenshots/5-resolution-details.png)
 
+- Restarted mail services (simulated)  
+- Verified email functionality restored  
+- Documented resolution steps  
 
+---
 
-In Progress
+## 5. Incident Resolved
+![Resolved](screenshots/4-incident-resolved.png)
 
+Ticket successfully resolved and closed.
 
+---
+
+## Skills Demonstrated
+- Incident lifecycle management (ServiceNow)  
+- ITSM workflow understanding  
+- Troubleshooting methodology  
+- Documentation and ticket handling  
+- Real-world helpdesk scenario simulation
